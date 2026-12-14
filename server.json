@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/veiculo_multas_radar-mcp",
+  "title": "Multas de Trânsito (Radar Federal)",
+  "description": "Looks up a vehicle's fines on the federal platform that unifies the issuing agencies, from the plate",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/veiculo_multas_radar-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_veiculo_multas_radar"
+    }
+  ]
+}
